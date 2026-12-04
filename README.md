@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**61** solved · 46 problems · 0 labs · 14 math · 1 intuition
+**62** solved · 46 problems · 0 labs · 14 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -83,6 +83,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Better than guessing the average?](https://www.deep-ml.com/intuition/better-than-average) | easy | 2026-12-01 | [solution](intuition/better-than-average-better-than-guessing-the-average) |
+| [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-04 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
 
 ---
 
