@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:49:57.378Z",
+  "generated_at": "2026-12-24T17:57:34.583Z",
   "items": {
     "problem:211": {
       "kind": "problem",
@@ -1047,6 +1047,19 @@
       "path": "problems/0071-calculate-root-mean-square-error-rmse",
       "first_solved_at": "2026-12-23T17:49:57.124Z",
       "last_pushed_at": "2026-12-23T17:49:57.124Z",
+      "language": "python",
+      "lines": 8
+    },
+    "intuition:ask-the-wrong-crowd": {
+      "kind": "intuition",
+      "id": "ask-the-wrong-crowd",
+      "title": "Ask the wrong crowd",
+      "difficulty": "easy",
+      "category": "Learning from rewards",
+      "url": "https://www.deep-ml.com/intuition/ask-the-wrong-crowd",
+      "path": "intuition/ask-the-wrong-crowd-ask-the-wrong-crowd",
+      "first_solved_at": "2026-12-24T17:57:33.638Z",
+      "last_pushed_at": "2026-12-24T17:57:33.638Z",
       "language": "python",
       "lines": 8
     }
