@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:07:43.547Z",
+  "generated_at": "2026-12-27T14:50:42.900Z",
   "items": {
     "problem:211": {
       "kind": "problem",
@@ -1086,6 +1086,19 @@
       "path": "problems/0073-calculate-dice-score-for-classification",
       "first_solved_at": "2026-12-26T18:07:42.779Z",
       "last_pushed_at": "2026-12-26T18:07:42.779Z",
+      "language": "python",
+      "lines": 11
+    },
+    "problem:75": {
+      "kind": "problem",
+      "id": "75",
+      "title": "Generate a Confusion Matrix for Binary Classification",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/75",
+      "path": "problems/0075-generate-a-confusion-matrix-for-binary-classification",
+      "first_solved_at": "2026-12-27T14:50:42.044Z",
+      "last_pushed_at": "2026-12-27T14:50:42.044Z",
       "language": "python",
       "lines": 11
     }
