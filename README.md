@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**89** solved · 70 problems · 0 labs · 15 math · 4 intuition
+**90** solved · 70 problems · 1 labs · 15 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -82,6 +82,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [QR Decomposition](https://www.deep-ml.com/problems/201) | hard | 2026-10-26 | [solution](problems/0201-qr-decomposition) |
 | [SVD of a 2x2 Matrix](https://www.deep-ml.com/problems/28) | hard | 2026-12-15 | [solution](problems/0028-svd-of-a-2x2-matrix) |
 | [Two-Sample T-Test Implementation](https://www.deep-ml.com/problems/211) | hard | 2026-10-18 | [solution](problems/0211-two-sample-t-test-implementation) |
+
+## Labs
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Tinygrad: Implement Your Own Gradient Descent Training Step](https://www.deep-ml.com/labs/33) | medium | 2026-12-30 | [solution](labs/0033-tinygrad-implement-your-own-gradient-descent-training-step) |
 
 ## Math
 
